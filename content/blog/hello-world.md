@@ -2,13 +2,13 @@
 title = "Hello, world"
 date = 2026-12-16
 description = "Why I'm starting this blog."
-draft = true
+draft = false
 
 [taxonomies]
 tags = ["meta"]
 +++
 
-This is a placeholder first post. Replace it with your own, then set `draft = false`.
+First post. I'll be writing here about forecasting, ML systems, Rust, Linux and whatever else I'm into.
 
 Code blocks are highlighted and follow the reader's light or dark mode:
 
