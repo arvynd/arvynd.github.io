@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="intro">
+  {{ section.content | safe }}
+</section>
+
+{% set blog = get_section(path="blog/_index.md") %}
+<h2 class="list-heading">Recent writing</h2>
+<ul class="post-list">
+  {% for post in blog.pages[:10] %}
+  <li>
+    <time>{{ post.date }}</time>
+    <a href="{{ post.permalink }}">{{ post.title }}</a>
+  </li>
+  {% else %}
+  <li class="muted">Nothing here yet. Soon.</li>
+  {% endfor %}
+</ul>
+{% if blog.pages | length > 10 %}
+<p><a href="{{ blog.permalink }}">All posts →</a></p>
+{% endif %}
+{% endblock content %}

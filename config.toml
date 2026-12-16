@@ -1,0 +1,33 @@
+# Change base_url if you use a custom domain or a repo not named arvynd.github.io
+base_url = "https://arvynd.github.io"
+title = "Aravind"
+description = "Notes on forecasting, ML systems, Rust, Linux, and whatever else I'm into."
+default_language = "en"
+
+compile_sass = false
+minify_html = true
+build_search_index = false
+
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+
+taxonomies = [
+  { name = "tags" },
+]
+
+[markdown]
+smart_punctuation = true
+external_links_target_blank = true
+external_links_no_referrer = true
+
+[markdown.highlighting]
+error_on_missing_language = true
+style = "inline"
+light_theme = "github-light"
+dark_theme = "github-dark"
+
+[extra]
+author = "Aravind"
+github = "https://github.com/arvynd"
+# Add more links here and they show up in the footer, e.g.
+# linkedin = "https://www.linkedin.com/in/..."

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}{{ section.title }} · {{ config.title }}{% endblock title %}
+
+{% block content %}
+<h1>{{ section.title }}</h1>
+{{ section.content | safe }}
+<ul class="post-list">
+  {% for post in section.pages %}
+  <li>
+    <time>{{ post.date }}</time>
+    <a href="{{ post.permalink }}">{{ post.title }}</a>
+  </li>
+  {% else %}
+  <li class="muted">Nothing here yet.</li>
+  {% endfor %}
+</ul>
+{% endblock content %}

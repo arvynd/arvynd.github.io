@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Tags · {{ config.title }}{% endblock title %}
+
+{% block content %}
+<h1>Tags</h1>
+<ul class="tag-list">
+  {% for term in terms %}
+  <li><a class="tag" href="{{ term.permalink }}">#{{ term.name }}</a> <span class="muted">({{ term.page_count }})</span></li>
+  {% endfor %}
+</ul>
+{% endblock content %}
